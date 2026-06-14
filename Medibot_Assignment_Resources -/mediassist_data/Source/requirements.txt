@@ -1,0 +1,39 @@
+# Document Parsing
+docling
+
+# LangChain
+langchain
+langchain-core
+langchain-community
+langchain-groq
+
+# Data Models
+pydantic
+
+# Environment Variables
+python-dotenv
+
+# PDF support
+pypdf
+
+# Utilities
+tqdm
+
+# Vector DB
+qdrant-client
+langchain-qdrant
+
+# Hybrid Search
+fastembed
+
+# Embeddings
+sentence-transformers
+langchain-huggingface
+
+
+fastapi
+
+uvicorn
+streamlit
+requests
+sqlite-utils
